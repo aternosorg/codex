@@ -7,12 +7,17 @@
     {
       "name": "Matthias Neid",
       "email": "matthias@aternos.org"
+    },
+    {
+      "name": "Paul Vogel",
+      "email": "paul@aternos.org"
     }
   ],
   "require": {
     "php": ">=8.5"
   },
   "require-dev": {
+    "phpbench/phpbench": "^1.7",
     "phpunit/phpunit": "^13"
   },
   "autoload": {
@@ -22,11 +27,16 @@
   },
   "autoload-dev": {
     "psr-4": {
+      "Aternos\\Codex\\Test\\Benchmarks\\": "test/benchmarks/",
       "Aternos\\Codex\\Test\\Src\\": "test/src/",
       "Aternos\\Codex\\Test\\Tests\\": "test/tests/"
-    }
+    },
+    "classmap": [
+      "test/benchmarks/Insight/KeywordProblems.php"
+    ]
   },
   "scripts": {
+    "bench": "phpbench run --report=default",
     "test": "phpunit test/tests"
   }
 }
