@@ -18,7 +18,7 @@
   },
   "require-dev": {
     "phpbench/phpbench": "^1.7",
-    "phpunit/phpunit": "^12"
+    "phpunit/phpunit": "^13"
   },
   "autoload": {
     "psr-4": {
